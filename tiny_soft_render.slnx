@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="tiny_soft_render.vcxproj" Id="afb03812-361c-4822-8d12-c1d176c0291f" />
+</Solution>

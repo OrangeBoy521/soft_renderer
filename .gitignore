@@ -1,0 +1,58 @@
+# ========================
+# Visual Studio
+# ========================
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build outputs
+x64/
+Debug/
+Release/
+*.obj
+*.exe
+*.dll
+*.lib
+*.pdb
+*.ilk
+*.log
+*.idb
+*.ipch
+*.tlog
+*.opendb
+*.aps
+
+# ========================
+# 大型模型/资源文件
+# ========================
+# .obj 模型文件（pangxie.obj 等 345MB+，不纳入版本控制）
+*.obj
+*.stl
+*.fbx
+*.bip
+
+# 但保留 obj/ 目录下的 png 贴图和 mtl 材质
+!*.png
+!*.jpg
+!*.mtl
+
+# ========================
+# Git 备份
+# ========================
+.git_backup/
+
+# ========================
+# IDE / 工具缓存
+# ========================
+.codebuddy/
+.workbuddy/
+*.db
+
+# ========================
+# OS 文件
+# ========================
+Thumbs.db
+Desktop.ini
+.DS_Store
